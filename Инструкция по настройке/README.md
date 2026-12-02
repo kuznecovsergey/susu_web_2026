@@ -346,6 +346,7 @@ grant select, insert, update, delete on public.groups, public.hobbies to app_adm
 
 Либо можно взять уже настроенное решение с конфигом из файлов: [PostgREST](./PostgREST). Варианты:
 * Скачать проект как архив целиком
+  ![alt text](images_md/image-48.png)
 * Склонировать проект через git
 * Скачать только директорию через [tehttps://downgit.github.io/xt](https://downgit.github.io/)
 
