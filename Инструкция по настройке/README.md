@@ -45,6 +45,9 @@
 В качестве СУБД будет выступать PostgreSQL.
 Backend разворачивается автоматически через PostgREST.
 
+Видеоинструкция:
+[https://nextcloud.ntcplt.ru/s/eSNqsNxsRXN3XAR](https://nextcloud.ntcplt.ru/s/eSNqsNxsRXN3XAR)
+
 # 1 СУБД PostgreSQL
 ## 1.1 Установка
 Требуется версия > 14.
