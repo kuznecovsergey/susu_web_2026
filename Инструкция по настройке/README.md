@@ -362,7 +362,7 @@ grant select, insert, update, delete on public.groups, public.hobbies to app_adm
 ```bash
 server-host = "127.0.0.1"
 server-port = 3000
-db-uri = "postgres://postgres:PASSWORD@127.0.0.1:5432/app-web"
+db-uri = "postgres://postgres:PASSWORD@127.0.0.1:5432/app_web"
 db-schemas   = "public"
 db-anon-role = "anon"
 jwt-secret   = "a60c74c2-6273-494f-b39e-8deb94567487"
@@ -373,7 +373,7 @@ openapi-server-proxy-uri = "http://127.0.0.1:3000"
 
 Строка подключения:
 * `postgres:PASSWORD` - Пользователь postgres и пароль от БД
-* `app-web` - Созданная БД для проекта
+* `app_web` - Созданная БД для проекта
 * `jwt-secret` - Сгенерированный ранее GUID
 
 Токены должны совпадать с тем, что было в БД:
